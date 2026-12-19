@@ -1,0 +1,21 @@
+{
+  "shared_openings_stratified": 460,
+  "template_rows_in_test": 89,
+  "template_accuracy_stratified": 0.9887640449438202,
+  "stratified_baseline": [
+    0.8585,
+    0.6802895375903901
+  ],
+  "stratified_winner": [
+    0.8385,
+    0.7521711234318378
+  ],
+  "grouped_baseline": [
+    0.8675632550718031,
+    0.6691808908290113
+  ],
+  "grouped_winner": [
+    0.8632322771825849,
+    0.7542650293484753
+  ]
+}

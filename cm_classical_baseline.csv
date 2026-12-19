@@ -1,0 +1,9 @@
+,Bank and transfers,Cards,Credit reporting,Debt collection,Mortgage,Other lending,Student loan,Vehicle loan
+Bank and transfers,356,18,20,1,0,0,0,0
+Cards,32,262,60,5,0,0,0,1
+Credit reporting,7,25,2336,37,6,0,3,3
+Debt collection,9,11,153,262,3,0,0,0
+Mortgage,9,2,26,1,94,0,1,0
+Other lending,7,15,19,10,3,3,2,0
+Student loan,3,3,17,5,0,0,95,0
+Vehicle loan,9,7,32,1,0,0,0,26

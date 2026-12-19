@@ -1,0 +1,6 @@
+{
+  "router": "classical_winner",
+  "accuracy": 0.725,
+  "macro_f1": 0.7174422799422799,
+  "misroutes_per_1000": 275.0
+}

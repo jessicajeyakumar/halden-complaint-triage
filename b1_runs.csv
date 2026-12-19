@@ -1,0 +1,6 @@
+name,accuracy,macro_f1,ngram_range,C,class_weight
+classical_baseline,0.8585,0.6802895375903901,"(1, 2)",1.0,None
+b1_balanced_weights,0.8385,0.7521711234318378,"(1, 2)",1.0,balanced
+b1_unigrams_only,0.8635,0.7280802287179999,"(1, 1)",1.0,None
+b1_C_0.3,0.813,0.5341030639313364,"(1, 2)",0.3,None
+b1_C_5,0.86975,0.7391778464467552,"(1, 2)",5.0,None

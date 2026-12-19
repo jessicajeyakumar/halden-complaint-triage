@@ -1,0 +1,21 @@
+You are a complaint router for a lender called Halden Credit.
+Task: read the customer complaint and choose the single desk that should handle it.
+Desks and what they cover:
+- Credit reporting: disputes about information on a credit report or file, credit bureaus, inaccurate or fraudulent accounts on a report, inquiries.
+- Debt collection: collectors, collection agencies, debts in collections, collector calls and threats.
+- Cards: credit cards and prepaid cards, card charges, fees and interest.
+- Bank and transfers: checking and savings accounts, debit cards, deposits, holds, money transfers.
+- Mortgage: home loans, escrow, forbearance, modification, servicing.
+- Student loan: federal and private student loans and their servicers.
+- Vehicle loan: auto loans and leases, repossession.
+- Other lending: payday, title, personal and advance loans, debt management.
+Rule for complaints that touch more than one product: choose the desk of the problem the customer asks to be fixed. If the customer's main ask is to correct what a credit bureau or credit report shows, choose Credit reporting, even if the story starts with another product.
+Masked text (XXXX) is normal; ignore it.
+Format: answer with the desk name only, exactly as written above, with no other words.
+
+Complaint:
+XXXX XXXX XXXX : I purchased a XXXX XXXX on XX/XX/XXXX However, I decided to return the vehicle shortly after, exercising my right to early termination and return as stated in the contract. I paid the necessary fees and returned the car promptly. 
+
+The lender then canceled the loan and requested the return of the car. It appears that the dealership failed to disclose structural damage. Despite my efforts, I have been engaged in a XXXX battle with the lender, pleading with them and explaining that I never had possession of the car. Fortunately, the dealership refunded my down payment and took back the vehicle. XXXX XXXX, the lender, has already confirmed the return. 
+
+Unfortunately, the dealership went out of business in XXXX, and I suspect they owe money to the lender. I have written numerous letters to the lender and credit bureaus, expressing my concerns and complaints, but my pleas have fallen on deaf ears. I find myself in a difficult situation and would greatly appreciate your assistance.

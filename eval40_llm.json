@@ -1,0 +1,7 @@
+{
+  "provider": "claude (in chat, no API)",
+  "accuracy": 0.85,
+  "macro_f1": 0.8375270562770563,
+  "unparseable": 0,
+  "misroutes_per_1000": 150.00000000000003
+}

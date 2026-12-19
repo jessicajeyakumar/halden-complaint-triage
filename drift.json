@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.8515,
+  "macro_f1": 0.7528178010514069,
+  "median_len_sample": 790.0,
+  "median_len_drift": 965.0,
+  "mask_share_drift": 0.819,
+  "majority_acc_drift": 0.5355,
+  "heldout_accuracy": 0.8385,
+  "heldout_macro_f1": 0.7521711234318378
+}

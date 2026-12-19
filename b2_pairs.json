@@ -1,0 +1,14 @@
+[
+  {
+    "pair": "Credit reporting <-> Debt collection",
+    "misroutes": 232
+  },
+  {
+    "pair": "Cards <-> Credit reporting",
+    "misroutes": 113
+  },
+  {
+    "pair": "Bank and transfers <-> Cards",
+    "misroutes": 55
+  }
+]
